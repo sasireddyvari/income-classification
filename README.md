@@ -6,13 +6,13 @@ Exploratory analysis and supervised prediction of income classes from tabular fe
 
 - Implemented exploratory analysis and supervised income classification on tabular data.
 
-## Architecture / workflow
+## Workflow
 
 ```text
 Tabular data → exploration → preprocessing → income classification → evaluation
 ```
 
-## Advantages and trade-offs
+## Responsible use
 
 Income predictions can encode demographic biases; do not use this implementation for consequential eligibility decisions.
 
