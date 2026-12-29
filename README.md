@@ -18,7 +18,7 @@ Tabular data → exploration → preprocessing → income classification → eva
 
 A conventional classifier provides a baseline for structured-data prediction without invoking an LLM.
 
-No independently reproduced benchmark. Income predictions can encode demographic biases; do not use this prototype for consequential eligibility decisions.
+Income predictions can encode demographic biases; do not use this prototype for consequential eligibility decisions.
 
 ## Repository structure
 
@@ -27,11 +27,3 @@ No independently reproduced benchmark. Income predictions can encode demographic
 ## Installation and usage
 
 Open the exploration notebook, then the prediction notebook in Jupyter. Configure dependencies and data paths as needed.
-
-## Testing and benchmarks
-
-No independently reproduced benchmark. Income predictions can encode demographic biases; do not use this prototype for consequential eligibility decisions.
-
-## License
-
-No explicit license file was identified in the repository root.
