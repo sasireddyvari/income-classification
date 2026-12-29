@@ -2,11 +2,9 @@
 
 Exploratory analysis and supervised prediction of income classes from tabular features.
 
-**Status:** ML experiment.
+## Implemented capabilities
 
-## Problem and approach
-
-A conventional classifier provides a baseline for structured-data prediction without invoking an LLM.
+- Implemented exploratory analysis and supervised income classification on tabular data.
 
 ## Architecture / workflow
 
@@ -16,9 +14,7 @@ Tabular data → exploration → preprocessing → income classification → eva
 
 ## Advantages and trade-offs
 
-A conventional classifier provides a baseline for structured-data prediction without invoking an LLM.
-
-Income predictions can encode demographic biases; do not use this prototype for consequential eligibility decisions.
+Income predictions can encode demographic biases; do not use this implementation for consequential eligibility decisions.
 
 ## Repository structure
 
